@@ -1,0 +1,17 @@
+[
+  {
+    "id": "document",
+    "version": "1.0"
+  },
+  {
+    "id": "CesiumMilkTruck",
+    "name": "Cesium Milk Truck",
+    "position": {
+      "cartographicDegrees": [ -75.62898254394531, 40.02804946899414, 0 ]
+    },
+    "model": {
+      "gltf": "Apps/SampleData/models/CesiumMilkTruck/CesiumMilkTruck.glb",
+      "scale": 1.0
+    }
+  }
+]
